@@ -68,4 +68,4 @@ Add your module to the if-else chain within the
 
 Follow the same check -> call structure as the other commands.
 
-
+![](https://cdn.discordapp.com/attachments/767839695190360154/768132575977275412/unknown.png)
