@@ -60,9 +60,9 @@ Last, head to index.js, and find the processMessage function.
 
 Add your module to the if-else chain within the
 
-**First** if block if your command is called using r!<command>
+**First if**  block if your command is called using r!<command>
 
-**Second** if block if your command is passive (e.g: notch).
+**Else** if block if your command is passive (e.g: notch).
 
 ![If-Else block](https://cdn.discordapp.com/attachments/767839695190360154/768130923929010246/unknown.png)
 
