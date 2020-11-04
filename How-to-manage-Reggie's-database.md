@@ -53,6 +53,13 @@ db.collection('Collection_Name').doc('Document_Name').set({
 
 If the collection or document specified **does NOT EXIST**, it will be **automatically created**.
 
+## How to create a Reggie Command to access Database
+In _index.js_, there is a Firestore reference `db`.
+
+Pass that reference as an argument to the command: `commands.time.main(channel, db);`
+
+Then the Firestore API call can be made in the command function.
+
 
 
 
